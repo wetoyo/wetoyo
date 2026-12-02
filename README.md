@@ -1,6 +1,7 @@
 ## I'm weto, yo. 🦆 
 Developer with a passion for algorithmic trading, financial modeling, and machine learning.
 
+Currently exploring looped transformers with residuals and quantization with learned partitions.
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
